@@ -1,15 +1,15 @@
                                             Hibernate Connection
 
 
-**Step 1:**Establish Database connection using **DatabaseConnectionPooling(DBCP)**.
+**Step 1:** Establish Database connection using **DatabaseConnectionPooling(DBCP)**.
 
-**Step 2:**Establish Sql Connection using **JTDS** (Readymade driver for Mssql)
+**Step 2:** Establish Sql Connection using **JTDS** (Readymade driver for Mssql)
 
-**Step 3:**Choose the Framework to use and provide the Datasource Connection (**Hibernate Template**)
+**Step 3:** Choose the Framework to use and provide the Datasource Connection (**Hibernate Template**)
 
-**Step 4:**Add the Hibernate core jar to the project as its a Hibernate Project   
+**Step 4:** Add the Hibernate core jar to the project as its a Hibernate Project   
 
-**Step 5:**As we are gonna use HibernateTemplate framework,Add the Spring orm framework to the project. 
+**Step 5:** As we are gonna use HibernateTemplate framework,Add the Spring orm framework to the project. 
 
 
 
