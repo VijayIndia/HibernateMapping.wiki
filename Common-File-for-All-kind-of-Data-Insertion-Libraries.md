@@ -11,7 +11,7 @@
 
             jdbc.DriverName//Provides the Driver which is gonna be used in the project
 
-**Step 2:**
+**Step 2:** (https://stackoverflow.com/questions/7405052/how-to-load-data-from-property-file-into-bean-property-values)
 
        Load the Properties file through Spring bean(beans.xml) and inject it into SqlAccess Class(DataAccess Object (According to DAO Pattern).
 
