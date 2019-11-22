@@ -15,4 +15,4 @@
 
        Load the Properties file through Spring bean(beans.xml) and inject it into SqlAccess Class(DataAccess Object (According to DAO Pattern).
 
-**Step 3:**(https://javarevisited.blogspot.com/2012/06/jdbc-database-connection-pool-in-spring.html#axzz65yQcetlr)
+**Step 3:** (https://javarevisited.blogspot.com/2012/06/jdbc-database-connection-pool-in-spring.html#axzz65yQcetlr)
