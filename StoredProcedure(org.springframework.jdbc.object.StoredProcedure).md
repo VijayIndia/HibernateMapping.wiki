@@ -3,12 +3,13 @@ StoredProcedure Library (https://www.tutorialspoint.com/springjdbc/springjdbc_st
 
 Special Cases:
 
-Case 1.Storing Date in Database(By Passing date in String Format from Java, and also receiving as Varchar in storedProcedure)
+Case 1.Storing Date without Time in Database(By Passing date in String Format from Java, and also receiving as Varchar in storedProcedure)
 
 Case 2.Storing Date in Database(By Passing date in Date & Time format from Java and also receiving as Date in storedProcedure)
 
 Case 3.Storing Date & Time in Database(By Passing Date&Time in Date format from Java and also receiving as DateTime in storedProcedure)
 
+Case 4.ISO8601 Date Format is not supported by SimpleDateFormat, so we will be using JodaTime (https://stackoverflow.com/questions/2201925/converting-iso-8601-compliant-string-to-java-util-date)
 
 Case 1:
 
